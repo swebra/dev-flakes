@@ -13,7 +13,7 @@
   in {
     devShells.${system}.default = pkgs.mkShellNoCC {
       packages = with pkgs; [
-        nodejs_22
+        nodejs_26
         pre-commit
       ];
     };
